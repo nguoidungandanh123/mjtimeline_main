@@ -1,0 +1,274 @@
+/* Optimized Timeline Component Styles */
+
+.timelineContainer {
+    padding: 1rem 0;
+}
+
+.timelineHeading {
+    margin-bottom: 1.5rem;
+    background: linear-gradient(90deg, #f8f8ff, #a5b4fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Post Card */
+.postCard {
+    background: linear-gradient(
+        145deg,
+        rgba(30, 30, 40, 0.9),
+        rgba(20, 20, 30, 0.95)
+    );
+    border: 1px solid rgba(100, 100, 255, 0.15);
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.postCard:hover {
+    border-color: rgba(100, 100, 255, 0.25);
+    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.1);
+    transform: translateY(-2px);
+}
+
+.postHeader {
+    margin-bottom: 0.75rem;
+}
+
+.authorBadge {
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    color: white;
+    font-family: "Monaco", "Courier New", monospace;
+}
+
+.timestamp {
+    color: rgba(160, 160, 180, 0.8);
+    font-size: 0.875rem;
+}
+
+.postContent {
+    color: rgba(240, 240, 255, 0.95);
+    line-height: 1.6;
+    word-break: break-word;
+    font-size: 0.95rem;
+}
+
+.postFooter {
+    margin-top: 0.75rem;
+}
+
+.reactions {
+    color: rgba(160, 160, 180, 0.8);
+    font-size: 0.85rem;
+}
+
+.editedLabel {
+    color: rgba(160, 160, 180, 0.6);
+    font-style: italic;
+}
+
+/* Posts List */
+.postsList {
+    animation: fadeIn 0.3s ease;
+}
+
+/* Loading State */
+.loadingContainer {
+    padding: 2rem;
+    text-align: center;
+}
+
+.loadingText {
+    display: block;
+    margin-top: 1rem;
+    color: rgba(160, 160, 180, 0.8);
+}
+
+/* Skeleton Loader */
+.skeletonContainer {
+    padding: 1rem 0;
+}
+
+.skeleton {
+    background: linear-gradient(
+        145deg,
+        rgba(30, 30, 40, 0.6),
+        rgba(20, 20, 30, 0.7)
+    );
+    border: 1px solid rgba(100, 100, 255, 0.1);
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    animation: shimmer 1.5s infinite;
+}
+
+.skeletonLine {
+    height: 12px;
+    background: rgba(100, 100, 120, 0.3);
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.skeletonShort {
+    width: 30%;
+}
+
+.skeletonFull {
+    width: 100%;
+}
+
+.skeletonHalf {
+    width: 60%;
+    margin-bottom: 0;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+/* Empty State */
+.emptyStateContainer {
+    padding: 2rem;
+    text-align: center;
+}
+
+.emptyState {
+    padding: 3rem;
+    background: linear-gradient(
+        145deg,
+        rgba(30, 30, 40, 0.6),
+        rgba(20, 20, 30, 0.7)
+    );
+    border-radius: 20px;
+    border: 1px dashed rgba(100, 100, 255, 0.3);
+}
+
+.emptyStateText {
+    color: rgba(160, 160, 180, 0.8);
+}
+
+/* Error State */
+.errorContainer {
+    padding: 2rem;
+    text-align: center;
+}
+
+.errorBox {
+    padding: 1.5rem;
+    border: 1px solid rgba(220, 50, 50, 0.25);
+    border-radius: 14px;
+    background: rgba(220, 50, 50, 0.08);
+}
+
+.errorHeading {
+    color: rgba(255, 120, 120, 0.9);
+    margin-bottom: 0.5rem;
+}
+
+.errorMessage {
+    color: rgba(220, 220, 240, 0.8);
+    display: block;
+    margin: 0.5rem 0 1rem 0;
+}
+
+/* Buttons */
+.retryButton {
+    margin-top: 1rem;
+    padding: 0.65rem 1.4rem;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.retryButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(99, 102, 241, 0.3);
+}
+
+.retryButton:active {
+    transform: translateY(0);
+}
+
+.showMoreContainer {
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.showMoreButton {
+    padding: 0.75rem 2rem;
+    border-radius: 12px;
+    border: 1px solid rgba(100, 100, 255, 0.3);
+    background: rgba(100, 100, 255, 0.1);
+    color: rgba(100, 100, 255, 0.9);
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.showMoreButton:hover {
+    background: rgba(100, 100, 255, 0.2);
+    border-color: rgba(100, 100, 255, 0.5);
+}
+
+/* Refreshing Indicator */
+.refreshingIndicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem;
+    margin-top: 2rem;
+    border-top: 1px solid rgba(100, 100, 255, 0.1);
+}
+
+.refreshingText {
+    color: rgba(160, 160, 180, 0.8);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .postCard {
+        padding: 1rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .timelineHeading {
+        font-size: 1.25rem;
+        margin-bottom: 1rem;
+    }
+
+    .postContent {
+        font-size: 0.9rem;
+    }
+
+    .emptyState {
+        padding: 2rem 1rem;
+    }
+
+    .errorBox {
+        padding: 1rem;
+    }
+}
